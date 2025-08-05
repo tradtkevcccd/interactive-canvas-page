@@ -1,0 +1,266 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="1894.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
+<p class="p1">&lt;title&gt;AI Use Tracking Interactive Handout&lt;/title&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-color: #f4f9f9;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>header {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-color: #4CAF50;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 1em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>nav {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-color: #333;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>nav a {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 1em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>nav a:hover {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-color: #575757;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>main {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 2em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width: 1000px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin: auto;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>section {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 2em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 1em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 2px 8px rgba(0,0,0,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>h2 {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: #333;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Quiz styles */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.quiz {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 1em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.question {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 1em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Drag and Drop styles */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.drag-container {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 1em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.drag-item, .drop-zone {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 1em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 2px dashed #ccc;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>min-width: 100px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: move;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.drop-zone {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-color: #f0f0f0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Clickable Diagram styles */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.diagram {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 1em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.diagram-part {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 1em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 2px solid #4CAF50;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-color: #e8f5e9;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: background-color 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.diagram-part:hover {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-color: #c8e6c9;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Visuals */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.visual {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin: 1em 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Download Button */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#downloadBtn {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-color: #4CAF50;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 1em 2em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 1em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#downloadBtn:hover {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-color: #45a049;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h1&gt;AI Use Tracking Interactive Handout&lt;/h1&gt;</p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;a href="#overview"&gt;Overview&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;a href="#quiz"&gt;Quiz&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;a href="#dragdrop"&gt;Drag-and-Drop Activities&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;a href="#diagram"&gt;Clickable Diagram&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;a href="#visuals"&gt;Engaging Visuals&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;a href="#progress"&gt;Save Progress&lt;/a&gt;</p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="overview"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Introduction&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;This interactive handout helps students understand AI use tracking and related activities. Engage with quizzes, drag-and-drop exercises, and clickable diagrams. Save your progress with the button below!&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="quiz" class="quiz"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Quick Quiz&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="question"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;&lt;strong&gt;1. What is the purpose of tracking AI use in assignments?&lt;/strong&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;label&gt;&lt;input type="radio" name="q1" value="a" /&gt; To monitor AI usage for academic integrity&lt;/label&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;label&gt;&lt;input type="radio" name="q1" value="b" /&gt; To improve AI algorithms&lt;/label&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;label&gt;&lt;input type="radio" name="q1" value="c" /&gt; For student engagement&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="question"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;&lt;strong&gt;2. Which AI tool might be used for literary analysis?&lt;/strong&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;label&gt;&lt;input type="radio" name="q2" value="a" /&gt; ChatGPT&lt;/label&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;label&gt;&lt;input type="radio" name="q2" value="b" /&gt; SurveyMonkey AI&lt;/label&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;label&gt;&lt;input type="radio" name="q2" value="c" /&gt; None of the above&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="dragdrop"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Drag-and-Drop Activity&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Match AI tools to their purposes by dragging the tool names to the correct purpose boxes.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="drag-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="drag-item" draggable="true" id="tool1"&gt;ChatGPT&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="drag-item" draggable="true" id="tool2"&gt;SurveyMonkey AI&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="drag-item" draggable="true" id="tool3"&gt;Code Autocomplete&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="margin-top:1em;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="drop-zone" data-answer="Generating ideas"&gt;Purpose: Generating ideas&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="drop-zone" data-answer="Survey creation"&gt;Purpose: Survey creation&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="drop-zone" data-answer="Code assistance"&gt;Purpose: Code assistance&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="diagram"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Clickable Diagram&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Click on different parts of the AI process to learn more.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="diagram"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="diagram-part" onclick="alert('Data Collection: Gathering relevant information.')"&gt;Data Collection&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="diagram-part" onclick="alert('Model Training: Teaching the AI to recognize patterns.')"&gt;Model Training&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="diagram-part" onclick="alert('Deployment: Using AI in real applications.')"&gt;Deployment&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="visuals"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Engaging Visuals&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Here is an example of an AI workflow:&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="https://images.unsplash.com/photo-1612831455547-fd0f2f4ee0b1?ixlib=rb-4.0.0&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="AI Workflow" class="visual" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="progress"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Save Your Progress&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Click the button below to download your current progress as a text file.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button id="downloadBtn"&gt;Download Progress&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p1">&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Drag-and-Drop functionality</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const dragItems = document.querySelectorAll('.drag-item');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const dropZones = document.querySelectorAll('.drop-zone');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>dragItems.forEach(item =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>item.addEventListener('dragstart', e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>e.dataTransfer.setData('text/plain', item.id);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>dropZones.forEach(zone =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>zone.addEventListener('dragover', e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>zone.style.backgroundColor = '#a5d6a7'; // highlight</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>zone.addEventListener('dragleave', e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>zone.style.backgroundColor = '#f0f0f0'; // reset</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>zone.addEventListener('drop', e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>zone.style.backgroundColor = '#f0f0f0';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const id = e.dataTransfer.getData('text/plain');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const draggedItem = document.getElementById(id);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (draggedItem) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Append the dragged item to the drop zone</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (!zone.querySelector(`#${id}`)) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>zone.appendChild(draggedItem);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Download progress as text file</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('downloadBtn').addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const content = `</p>
+<p class="p1">AI Use Tracking Handout Progress</p>
+<p class="p2"><br></p>
+<p class="p1">Quiz Answers:</p>
+<p class="p1">1. ${document.querySelector('input[name="q1"]:checked') ? document.querySelector('input[name="q1"]:checked').parentNode.innerText : 'No answer selected'}</p>
+<p class="p1">2. ${document.querySelector('input[name="q2"]:checked') ? document.querySelector('input[name="q2"]:checked').parentNode.innerText : 'No answer selected'}</p>
+<p class="p2"><br></p>
+<p class="p1">Drag-and-Drop Matches:</p>
+<p class="p1">Purpose: Generating ideas</p>
+<p class="p1">- ${document.querySelector('#tool1').parentNode.querySelector('.drop-zone[data-answer="Generating ideas"]')?.contains(document.querySelector('#tool1')) ? 'ChatGPT' : 'Not matched'}</p>
+<p class="p1">Purpose: Survey creation</p>
+<p class="p1">- ${document.querySelector('#tool2').parentNode.querySelector('.drop-zone[data-answer="Survey creation"]')?.contains(document.querySelector('#tool2')) ? 'SurveyMonkey AI' : 'Not matched'}</p>
+<p class="p1">Purpose: Code assistance</p>
+<p class="p1">- ${document.querySelector('#tool3').parentNode.querySelector('.drop-zone[data-answer="Code assistance"]')?.contains(document.querySelector('#tool3')) ? 'Code Autocomplete' : 'Not matched'}</p>
+<p class="p1">`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const blob = new Blob([content], { type: 'text/plain' });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const url = URL.createObjectURL(blob);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const a = document.createElement('a');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>a.href = url;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>a.download = 'student_progress.txt';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>a.click();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>URL.revokeObjectURL(url);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
